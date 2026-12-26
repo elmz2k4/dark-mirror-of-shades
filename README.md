@@ -9,7 +9,7 @@ Before Mason Lordes and Ava Eaton ever stepped inside Blackwood Manor, Captain A
 No spoilers for the novel—just the final night that started it all.
 
 ### Continue the Story
-* **Read the Book:** *The Dark Mirror of Shades (The Shop of Esoteric Mysteries | Book One)*
+* **Read the Book:** *The Dark Mirror of Shades (https://link.amazon/B0e2ibdrk)*
 * **Explore the Hub:** [patrickbarberwritings.com](https://www.patrickbarberwritings.com/)
 * **More Games:** [psionic.patrickbarberwritings.com](https://psionic.patrickbarberwritings.com/studio)
 
