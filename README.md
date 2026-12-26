@@ -11,7 +11,7 @@ No spoilers for the novel—just the final night that started it all.
 ### Continue the Story
 * **Read the Book:** *[The Dark Mirror of Shades](https://link.amazon/B0e2ibdrk)*
 * **Explore the Hub:** [patrickbarberwritings.com](https://www.patrickbarberwritings.com/)
-* **More Games:** [psionic.patrickbarberwritings.com](https://psionic.patrickbarberwritings.com/studio)
+* **More Games:** [psionic.patrickbarberwritings.com](https://www.psionic.patrickbarberwritings.com/studio)
 
 ---
 © 2026 Patrick E. Barber II / Psionic Terminal. All Rights Reserved. No permission is granted to copy, modify, or redistribute the game assets, story, or source code.
